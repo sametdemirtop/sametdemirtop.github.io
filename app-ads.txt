@@ -1,1 +1,1 @@
-# Pulse Cast. Filled in with the AdMob publisher id (google.com, pub-…, DIRECT, f08c47fec0942fa0).
+google.com, pub-3792677999897953, DIRECT, f08c47fec0942fa0
